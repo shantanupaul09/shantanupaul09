@@ -1,27 +1,51 @@
-<!-- ===================== HEADER ===================== -->
+<!-- ═══════════════════════ HERO ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shantanu%20Paul&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%7C%20MERN%20Stack%20Developer&descAlignY=60&descSize=20" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2A66,50:1E63D6,100:4FA3FF&height=260&section=header&text=Shantanu%20Paul&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Software%20Engineer%20%C2%B7%20MERN%20%C2%B7%20Next.js%20%C2%B7%20NestJS&descAlignY=58&descSize=20" />
 </p>
 
 <p align="center">
   <a href="https://shantanupaul.in">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer+%F0%9F%9A%80;React+%7C+Next.js+%7C+NestJS+%7C+TypeScript;Web%2C+Mobile+%26+SaaS+Apps;Open+to+Full+Stack+%2F+React+roles+%F0%9F%A4%9D" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=800&color=1E90FF&center=true&vCenter=true&width=700&lines=I+build+fast%2C+scalable+web+%26+SaaS+products+%F0%9F%9A%80;React+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+TypeScript;Shipping+live+products+used+across+Europe+%26+India;Open+to+Full+Stack+%2F+React+roles+%F0%9F%A4%9D" alt="Typing SVG" />
   </a>
 </p>
 
+<!-- Call-to-action buttons -->
 <p align="center">
-  <a href="https://shantanupaul.in"><img src="https://img.shields.io/badge/🌐_Portfolio-shantanupaul.in-36BCF7?style=for-the-badge" /></a>
-  <a href="https://www.linkedin.com/in/shantanupauldeveloper/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:shantanupaul099@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=shantanupauldev&label=Profile+Views&color=36BCF7&style=for-the-badge" />
+  <a href="https://shantanupaul.in"><img src="https://img.shields.io/badge/View_Portfolio-1E63D6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>&nbsp;
+  <a href="mailto:shantanupaul099@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-FFFFFF?style=for-the-badge&logo=gmail&logoColor=1E63D6&labelColor=FFFFFF&color=FFFFFF" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/shantanupauldeveloper/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=shantanupauldev&label=Profile+Views&color=1E63D6&style=for-the-badge" />
 </p>
 
-<!-- ===================== ABOUT ===================== -->
-<h2>🧑‍💻 About Me</h2>
+<!-- Nav bar -->
+<p align="center">
+  <b>
+  <a href="#about">About</a> &nbsp;•&nbsp;
+  <a href="#stack">Tech Stack</a> &nbsp;•&nbsp;
+  <a href="#experience">Experience</a> &nbsp;•&nbsp;
+  <a href="#projects">Projects</a> &nbsp;•&nbsp;
+  <a href="#stats">Stats</a> &nbsp;•&nbsp;
+  <a href="#contact">Contact</a>
+  </b>
+</p>
 
-<table>
+<!-- Impact strip -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-2%2B_Years-1E63D6?style=flat-square&labelColor=0A2A66" />
+  <img src="https://img.shields.io/badge/Live_Products-4-1E63D6?style=flat-square&labelColor=0A2A66" />
+  <img src="https://img.shields.io/badge/Govt._Project-Madhya_Pradesh-1E63D6?style=flat-square&labelColor=0A2A66" />
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86_Rising_Star-E2X_Infotech-1E63D6?style=flat-square&labelColor=0A2A66" />
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A2A66,50:1E63D6,100:4FA3FF&height=3" />
+
+<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+<a id="about"></a>
+<h2 align="center">🧑‍💻 About Me</h2>
+
+<table align="center">
 <tr>
-<td width="60%">
+<td width="58%" valign="top">
 
 ```ts
 const shantanu = {
@@ -30,193 +54,234 @@ const shantanu = {
   experience: "2+ years",
   location: "Uttar Pradesh, India 🇮🇳",
   builds: ["Web apps", "Mobile apps", "SaaS"],
-  stack: ["React.js", "Next.js", "Node.js", "NestJS", "TypeScript"],
+  stack: ["React", "Next.js", "Node.js", "NestJS", "TypeScript"],
   databases: ["MongoDB", "PostgreSQL", "MySQL"],
-  education: "MCA @ Galgotias University, Greater Noida",
-  award: "🏆 Rising Star Award — E2X Infotech",
+  education: "MCA @ Galgotias University",
+  currentlyOpenTo: "Full Stack / React roles",
 };
 ```
 
 </td>
-<td width="40%" align="center">
+<td width="42%" align="center" valign="middle">
 
-🏆 **Rising Star Award**<br/><sub>E2X Infotech · Jan 2026</sub>
+<h3>🏆 Rising Star Award</h3>
+<sub>E2X Infotech · Jan 2026</sub>
 <br/><br/>
-🏛️ **Govt. of Madhya Pradesh**<br/><sub>FRAS Super Admin Dashboard</sub>
+<h3>🏛️ Govt. of Madhya Pradesh</h3>
+<sub>FRAS Super Admin Dashboard</sub>
 <br/><br/>
-🌍 **Live products**<br/><sub>Favotrip · Ozeart · OctoTable</sub>
+<h3>🌍 Live Products</h3>
+<sub>Favotrip · Ozeart · OctoTable</sub>
 
 </td>
 </tr>
 </table>
 
-<!-- ===================== TECH STACK ===================== -->
-<h2>🛠️ Tech Stack</h2>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A2A66,50:1E63D6,100:4FA3FF&height=3" />
+
+<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
+<a id="stack"></a>
+<h2 align="center">🛠️ Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,astro,tailwind,nodejs,express,nestjs&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,docker,nginx,githubactions,vercel,git,github,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,nestjs,python&theme=light&perline=9" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,docker,nginx,githubactions,vercel,git,postman&theme=light&perline=10" />
 </p>
 
-<details>
-<summary><b>📋 Full skill list (click to expand)</b></summary>
-<br/>
+<table align="center">
+<tr>
+<td align="center" width="20%"><b>🎨 Frontend & Mobile</b></td>
+<td>
+<img src="https://img.shields.io/badge/React.js-1E63D6?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-1E63D6?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Astro.js-1E63D6?style=flat-square&logo=astro&logoColor=white" />
+<img src="https://img.shields.io/badge/Zustand-1E63D6?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-1E63D6?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/TanStack_(Start,_Router,_Query,_Form)-1E63D6?style=flat-square&logo=reactquery&logoColor=white" />
+<img src="https://img.shields.io/badge/React_Native-1E63D6?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/NativeWind-1E63D6?style=flat-square&logo=tailwindcss&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td align="center"><b>⚙️ Backend & APIs</b></td>
+<td>
+<img src="https://img.shields.io/badge/Node.js-0A2A66?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/NestJS-0A2A66?style=flat-square&logo=nestjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-0A2A66?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_APIs-0A2A66?style=flat-square" />
+<img src="https://img.shields.io/badge/Microservices-0A2A66?style=flat-square" />
+<img src="https://img.shields.io/badge/Socket.IO-0A2A66?style=flat-square&logo=socketdotio&logoColor=white" />
+<img src="https://img.shields.io/badge/Meta_Marketing_API-0A2A66?style=flat-square&logo=meta&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI_API-0A2A66?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq_API-0A2A66?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td align="center"><b>🗄️ Databases & ORM</b></td>
+<td>
+<img src="https://img.shields.io/badge/MongoDB-1E63D6?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-1E63D6?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-1E63D6?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-1E63D6?style=flat-square&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeORM-1E63D6?style=flat-square&logo=typeorm&logoColor=white" />
+<img src="https://img.shields.io/badge/Mongoose-1E63D6?style=flat-square&logo=mongoose&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td align="center"><b>🚀 DevOps & Security</b></td>
+<td>
+<img src="https://img.shields.io/badge/Docker-0A2A66?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-0A2A66?style=flat-square&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Nginx-0A2A66?style=flat-square&logo=nginx&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-0A2A66?style=flat-square&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Render-0A2A66?style=flat-square&logo=render&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-0A2A66?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/OAuth_2.0-0A2A66?style=flat-square&logo=auth0&logoColor=white" />
+<img src="https://img.shields.io/badge/RBAC-0A2A66?style=flat-square" />
+<img src="https://img.shields.io/badge/Better_Auth-0A2A66?style=flat-square" />
+<img src="https://img.shields.io/badge/Rate_Limiting-0A2A66?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td align="center"><b>💬 Languages & Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/TypeScript-1E63D6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript_(ES2022+)-1E63D6?style=flat-square&logo=javascript&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-1E63D6?style=flat-square" />
+<img src="https://img.shields.io/badge/Python_(Basic)-1E63D6?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-1E63D6?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/Postman-1E63D6?style=flat-square&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/Axios-1E63D6?style=flat-square&logo=axios&logoColor=white" />
+<img src="https://img.shields.io/badge/Chart.js-1E63D6?style=flat-square&logo=chartdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Agile%2FScrum-1E63D6?style=flat-square" />
+</td>
+</tr>
+</table>
 
-**Frontend & Mobile**<br/>
-![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro.js-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![TanStack](https://img.shields.io/badge/TanStack_(Start,_Router,_Query,_Form)-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![NativeWind](https://img.shields.io/badge/NativeWind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A2A66,50:1E63D6,100:4FA3FF&height=3" />
 
-**Backend & APIs**<br/>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0096D6?style=flat-square)
-![Microservices](https://img.shields.io/badge/Microservices-6C63FF?style=flat-square)
-![Socket.IO](https://img.shields.io/badge/WebSockets_(Socket.IO)-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![Meta](https://img.shields.io/badge/Meta_Marketing_API-0467DF?style=flat-square&logo=meta&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat-square)
-
-**Databases & ORM**<br/>
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
-
-**DevOps & Security**<br/>
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_(CI%2FCD)-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![OAuth](https://img.shields.io/badge/OAuth_2.0-EB5424?style=flat-square&logo=auth0&logoColor=white)
-![RBAC](https://img.shields.io/badge/RBAC-555555?style=flat-square)
-![Better Auth](https://img.shields.io/badge/Better_Auth-000000?style=flat-square)
-![Rate Limiting](https://img.shields.io/badge/Rate_Limiting-555555?style=flat-square)
-
-**Languages**<br/>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript_(ES2022+)-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![Python](https://img.shields.io/badge/Python_(Basic)-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Tools**<br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile%2FScrum-555555?style=flat-square)
-
-</details>
-
-<!-- ===================== EXPERIENCE ===================== -->
-<h2>💼 Experience</h2>
+<!-- ═══════════════════════ EXPERIENCE ═══════════════════════ -->
+<a id="experience"></a>
+<h2 align="center">💼 Experience</h2>
 
 <table>
 <tr>
+<td width="6%" align="center" valign="top">🔵</td>
 <td>
 
-### 🏢 Software Engineer — E2X Infotech Pvt. Ltd.
-`Oct 2025 – Present` · Uttar Pradesh, India
+### Software Engineer · E2X Infotech Pvt. Ltd.
+<img src="https://img.shields.io/badge/Oct_2025_–_Present-1E63D6?style=flat-square" /> <img src="https://img.shields.io/badge/Uttar_Pradesh,_India-0A2A66?style=flat-square" />
 
-- Developed voucher module functionality for **Favotrip** ([favotrip.nl](https://favotrip.nl/)) using Next.js, React.js and TanStack Query; integrated REST APIs and contributed to backend development using NestJS and MySQL
-- Designed and developed **Ozeart** ([ozeart.com](https://ozeart.com/)), a full-stack e-commerce platform using React.js, Next.js and TanStack Start, with Next.js backend services, MongoDB and PostgreSQL
-- Contributed to **Meta Marketing API integration** for **OctoTable** ([octotable.com](https://www.octotable.com/en/)), enabling Facebook and Instagram advertising using React.js, Node.js, MySQL and Meta Graph API
+- 🧾 Built the **voucher module** for **[Favotrip](https://favotrip.nl/)** with Next.js, React and TanStack Query, plus NestJS / MySQL backend APIs
+- 🛒 Designed and developed **[Ozeart](https://ozeart.com/)**, a full-stack e-commerce platform on React, Next.js and TanStack Start, backed by MongoDB and PostgreSQL
+- 📣 Contributed to the **Meta Marketing API integration** for **[OctoTable](https://www.octotable.com/en/)**, enabling Facebook & Instagram ads (React, Node.js, MySQL, Graph API)
 
 </td>
 </tr>
 <tr>
+<td align="center" valign="top">⚪</td>
 <td>
 
-### 🏢 Software Engineer — Aieze
-`Jul 2024 – Sep 2025` · Uttar Pradesh, India
+### Software Engineer · Aieze
+<img src="https://img.shields.io/badge/Jul_2024_–_Sep_2025-1E63D6?style=flat-square" /> <img src="https://img.shields.io/badge/Uttar_Pradesh,_India-0A2A66?style=flat-square" />
 
-- Developed the **Super Admin Dashboard for FRAS** (Facial Recognition Attendance System) for the **Government of Madhya Pradesh** using Next.js, React.js, Axios and TanStack Query for REST API integration, data fetching, caching and server-state management
-- Built reusable Next.js and Tailwind CSS components and implemented JWT authentication with refresh-token rotation
+- 🏛️ Built the **Super Admin Dashboard for FRAS** (Facial Recognition Attendance System) for the **Government of Madhya Pradesh** using Next.js, React, Axios and TanStack Query
+- 🔐 Created reusable Next.js + Tailwind components and implemented **JWT auth with refresh-token rotation**
 
 </td>
 </tr>
 </table>
 
-<!-- ===================== PROJECTS ===================== -->
-<h2>🚀 Featured Projects</h2>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A2A66,50:1E63D6,100:4FA3FF&height=3" />
+
+<!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+<a id="projects"></a>
+<h2 align="center">🚀 Featured Projects</h2>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### ✈️ [Favotrip](https://favotrip.nl/) — Travel Deals Platform
-`Dec 2025 – Feb 2026`<br/>
+<h3>✈️ Favotrip</h3>
+<sub><b>TRAVEL DEALS PLATFORM</b> · Dec 2025 – Feb 2026</sub>
+<br/><br/>
 Built the voucher module with Next.js and TanStack Query (data fetching, caching, server state) and supporting NestJS / MySQL APIs.
-
-![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs)
-![TanStack Query](https://img.shields.io/badge/-TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<br/><br/>
+<img src="https://img.shields.io/badge/Next.js-1E63D6?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/TanStack_Query-1E63D6?style=flat-square&logo=reactquery&logoColor=white" />
+<img src="https://img.shields.io/badge/NestJS-1E63D6?style=flat-square&logo=nestjs&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-1E63D6?style=flat-square&logo=mysql&logoColor=white" />
+<br/><br/>
+<a href="https://favotrip.nl/"><img src="https://img.shields.io/badge/Visit_Live_→-0A2A66?style=for-the-badge" /></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### 🛒 [Ozeart](https://ozeart.com/) — E-Commerce Platform
-`Jun 2026 – Sep 2026`<br/>
+<h3>🛒 Ozeart</h3>
+<sub><b>E-COMMERCE PLATFORM</b> · Jun 2026 – Sep 2026</sub>
+<br/><br/>
 Designed and built a full-stack e-commerce platform: responsive storefront plus Next.js APIs on MongoDB and PostgreSQL.
-
-![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs)
-![TanStack Start](https://img.shields.io/badge/-TanStack_Start-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+<br/><br/>
+<img src="https://img.shields.io/badge/Next.js-1E63D6?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/TanStack_Start-1E63D6?style=flat-square&logo=reactquery&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-1E63D6?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-1E63D6?style=flat-square&logo=postgresql&logoColor=white" />
+<br/><br/>
+<a href="https://ozeart.com/"><img src="https://img.shields.io/badge/Visit_Live_→-0A2A66?style=for-the-badge" /></a>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### 📣 [OctoTable](https://www.octotable.com/en/) — Meta Marketing API Integration
-`Mar 2026 – May 2026`<br/>
+<h3>📣 OctoTable</h3>
+<sub><b>META MARKETING API INTEGRATION</b> · Mar 2026 – May 2026</sub>
+<br/><br/>
 Integrated the Meta Marketing API into a restaurant reservation SaaS to support Facebook and Instagram advertising.
-
-![React](https://img.shields.io/badge/-React.js-20232A?style=flat-square&logo=react)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<br/><br/>
+<img src="https://img.shields.io/badge/React.js-1E63D6?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-1E63D6?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-1E63D6?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Meta_Graph_API-1E63D6?style=flat-square&logo=meta&logoColor=white" />
+<br/><br/>
+<a href="https://www.octotable.com/en/"><img src="https://img.shields.io/badge/Visit_Live_→-0A2A66?style=for-the-badge" /></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### 🧑‍🤝‍🧑 FRAS — Super Admin Dashboard (Govt. of Madhya Pradesh)
-`Aug 2024 – Sep 2025`<br/>
+<h3>🧑‍🤝‍🧑 FRAS Dashboard</h3>
+<sub><b>GOVT. OF MADHYA PRADESH</b> · Aug 2024 – Sep 2025</sub>
+<br/><br/>
 Built the Super Admin Dashboard for a Facial Recognition Attendance System, integrating REST APIs with Axios and TanStack Query.
-
-![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs)
-![TanStack Query](https://img.shields.io/badge/-TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+<br/><br/>
+<img src="https://img.shields.io/badge/Next.js-1E63D6?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/TanStack_Query-1E63D6?style=flat-square&logo=reactquery&logoColor=white" />
+<img src="https://img.shields.io/badge/Axios-1E63D6?style=flat-square&logo=axios&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-1E63D6?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+<br/><br/>
+<img src="https://img.shields.io/badge/🔒_Government_Project-0A2A66?style=for-the-badge" />
 
 </td>
 </tr>
 </table>
 
-<!-- ===================== STATS ===================== -->
-<h2>📊 GitHub Analytics</h2>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A2A66,50:1E63D6,100:4FA3FF&height=3" />
+
+<!-- ═══════════════════════ STATS ═══════════════════════ -->
+<a id="stats"></a>
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shantanupauldev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shantanupauldev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shantanupauldev&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0A2A66&title_color=FFFFFF&text_color=DCE8FF&icon_color=4FA3FF&border_radius=12" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shantanupauldev&layout=compact&hide_border=true&bg_color=0A2A66&title_color=FFFFFF&text_color=DCE8FF&border_radius=12" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shantanupauldev&theme=tokyonight&hide_border=true&background=0d1117" />
+  <img src="https://streak-stats.demolab.com?user=shantanupauldev&hide_border=true&background=0A2A66&ring=4FA3FF&fire=4FA3FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=DCE8FF&dates=9FC2FF&stroke=1E63D6&border_radius=12" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shantanupauldev&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shantanupauldev&bg_color=0A2A66&color=FFFFFF&title_color=FFFFFF&line=4FA3FF&point=FFFFFF&area=true&area_color=1E63D6&hide_border=true&radius=12" />
 </p>
 
 <!-- Contribution snake (needs the snake.yml workflow) -->
@@ -227,19 +292,50 @@ Built the Super Admin Dashboard for a Facial Recognition Attendance System, inte
   </picture>
 </p>
 
-<!-- ===================== EDUCATION ===================== -->
-<h2>🎓 Education</h2>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A2A66,50:1E63D6,100:4FA3FF&height=3" />
 
-- **Master of Computer Applications (MCA)** — Galgotias University, Greater Noida *(Jan 2027 – Present)*
+<!-- ═══════════════════════ EDUCATION & AWARDS ═══════════════════════ -->
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<!-- ===================== AWARDS ===================== -->
-<h2>🏆 Certifications & Awards</h2>
+<h3>🎓 Education</h3>
 
-- 🥇 **Rising Star Award** — E2X Infotech, for leading HRMS development *(Jan 2026)*
-- 🎖️ **Certificate of Recognition** — Aieze *(Oct 2024)*
-- 📜 Full Stack Development — Skill Academy · Complete Full Stack Web Development — Udemy · React & Redux — KG Coding
+**Master of Computer Applications (MCA)**<br/>
+Galgotias University, Greater Noida<br/>
+<img src="https://img.shields.io/badge/Jan_2027_–_Present-1E63D6?style=flat-square" />
 
-<!-- ===================== FOOTER ===================== -->
+</td>
+<td width="50%" valign="top">
+
+<h3>🏆 Certifications & Awards</h3>
+
+- 🥇 **Rising Star Award**, E2X Infotech, for leading HRMS development *(Jan 2026)*
+- 🎖️ **Certificate of Recognition**, Aieze *(Oct 2024)*
+- 📜 Full Stack Development (Skill Academy)
+- 📜 Complete Full Stack Web Development (Udemy)
+- 📜 React & Redux (KG Coding)
+
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════ CONTACT / CTA ═══════════════════════ -->
+<a id="contact"></a>
+<h2 align="center">🤝 Let's Work Together</h2>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&text=Let's%20build%20something%20great!&fontSize=22&fontColor=ffffff&fontAlignY=70" />
+  Have a product to build or a role to fill? I'm open to <b>Full Stack / React</b> opportunities.<br/>
+  I reply quickly. Drop a message 👇
+</p>
+
+<p align="center">
+  <a href="mailto:shantanupaul099@gmail.com"><img src="https://img.shields.io/badge/shantanupaul099@gmail.com-1E63D6?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/shantanupauldeveloper/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
+  <a href="https://shantanupaul.in"><img src="https://img.shields.io/badge/shantanupaul.in-0A2A66?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+</p>
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4FA3FF,50:1E63D6,100:0A2A66&height=140&section=footer&text=Let's%20build%20something%20great!&fontSize=24&fontColor=ffffff&fontAlignY=72" />
 </p>
