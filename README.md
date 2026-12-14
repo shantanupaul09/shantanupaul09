@@ -272,7 +272,7 @@ Built the Super Admin Dashboard for a Facial Recognition Attendance System, inte
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shantanupauldev&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0A2A66&title_color=FFFFFF&text_color=DCE8FF&icon_color=4FA3FF&border_radius=12" />
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shantanupauldev&show_icons=true&hide_border=true&bg_color=0A2A66&title_color=FFFFFF&text_color=DCE8FF&icon_color=4FA3FF&border_radius=12&cache_seconds=86400" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shantanupauldev&layout=compact&hide_border=true&bg_color=0A2A66&title_color=FFFFFF&text_color=DCE8FF&border_radius=12" />
 </p>
 
@@ -281,7 +281,7 @@ Built the Super Admin Dashboard for a Facial Recognition Attendance System, inte
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shantanupauldev&bg_color=0A2A66&color=FFFFFF&title_color=FFFFFF&line=4FA3FF&point=FFFFFF&area=true&area_color=1E63D6&hide_border=true&radius=12" />
+  <img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shantanupauldev&bg_color=0A2A66&color=FFFFFF&line=4FA3FF&point=FFFFFF&area=true&area_color=1E63D6&hide_border=true" />
 </p>
 
 <!-- Contribution snake (needs the snake.yml workflow) -->
