@@ -280,10 +280,6 @@ Built the Super Admin Dashboard for a Facial Recognition Attendance System, inte
   <img src="https://streak-stats.demolab.com?user=shantanupauldev&hide_border=true&background=0A2A66&ring=4FA3FF&fire=4FA3FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=DCE8FF&dates=9FC2FF&stroke=1E63D6&border_radius=12" />
 </p>
 
-<p align="center">
-  <img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shantanupauldev&bg_color=0A2A66&color=FFFFFF&line=4FA3FF&point=FFFFFF&area=true&area_color=1E63D6&hide_border=true" />
-</p>
-
 <!-- Contribution snake (needs the snake.yml workflow) -->
 <p align="center">
   <picture>
