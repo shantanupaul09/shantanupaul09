@@ -13,8 +13,8 @@
 <p align="center">
   <a href="https://shantanupaul.in"><img src="https://img.shields.io/badge/View_Portfolio-1E63D6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>&nbsp;
   <a href="mailto:shantanupaul099@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-FFFFFF?style=for-the-badge&logo=gmail&logoColor=1E63D6&labelColor=FFFFFF&color=FFFFFF" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/shantanupauldeveloper/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=shantanupauldev&label=Profile+Views&color=1E63D6&style=for-the-badge" />
+  <a href="https://www.linkedin.com/in/shantanupaul09/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=shantanupaul09&label=Profile+Views&color=1E63D6&style=for-the-badge" />
 </p>
 
 <!-- Nav bar -->
@@ -272,19 +272,19 @@ Built the Super Admin Dashboard for a Facial Recognition Attendance System, inte
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shantanupauldev&show_icons=true&hide_border=true&bg_color=0A2A66&title_color=FFFFFF&text_color=DCE8FF&icon_color=4FA3FF&border_radius=12&cache_seconds=86400" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shantanupauldev&layout=compact&hide_border=true&bg_color=0A2A66&title_color=FFFFFF&text_color=DCE8FF&border_radius=12" />
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shantanupaul09&show_icons=true&hide_border=true&bg_color=0A2A66&title_color=FFFFFF&text_color=DCE8FF&icon_color=4FA3FF&border_radius=12&cache_seconds=86400" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shantanupaul09&layout=compact&hide_border=true&bg_color=0A2A66&title_color=FFFFFF&text_color=DCE8FF&border_radius=12" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shantanupauldev&hide_border=true&background=0A2A66&ring=4FA3FF&fire=4FA3FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=DCE8FF&dates=9FC2FF&stroke=1E63D6&border_radius=12" />
+  <img src="https://streak-stats.demolab.com?user=shantanupaul09&hide_border=true&background=0A2A66&ring=4FA3FF&fire=4FA3FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=DCE8FF&dates=9FC2FF&stroke=1E63D6&border_radius=12" />
 </p>
 
 <!-- Contribution snake (needs the snake.yml workflow) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shantanupauldev/shantanupauldev/output/github-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/shantanupauldev/shantanupauldev/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shantanupaul09/shantanupaul09/output/github-snake-dark.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/shantanupaul09/shantanupaul09/output/github-snake.svg" />
   </picture>
 </p>
 
@@ -327,7 +327,7 @@ Galgotias University, Greater Noida<br/>
 
 <p align="center">
   <a href="mailto:shantanupaul099@gmail.com"><img src="https://img.shields.io/badge/shantanupaul099@gmail.com-1E63D6?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/shantanupauldeveloper/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/shantanupaul09/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
   <a href="https://shantanupaul.in"><img src="https://img.shields.io/badge/shantanupaul.in-0A2A66?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 
