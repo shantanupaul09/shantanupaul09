@@ -48,7 +48,7 @@
 <td width="58%" valign="top">
 
 ```ts
-const shantanu = {
+let shantanu = {
   role: "Full Stack Software Engineer",
   company: "E2X Infotech Pvt. Ltd.",
   experience: "2+ years",
