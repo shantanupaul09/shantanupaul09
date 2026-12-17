@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HERO ═══════════════════════ -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2A66,50:1E63D6,100:4FA3FF&height=260&section=header&text=Shantanu%20Paul&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Software%20Engineer%20%C2%B7%20MERN%20%C2%B7%20Next.js%20%C2%B7%20NestJS&descAlignY=58&descSize=20" />
+  <img width="100%" src="./public/banner.avif" alt="Shantanu Paul | Full Stack Software Engineer" />
 </p>
 
 <p align="center">
