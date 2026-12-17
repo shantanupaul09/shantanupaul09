@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HERO ═══════════════════════ -->
 <p align="center">
-  <img width="100%" src="./public/banner.avif" alt="Shantanu Paul | Full Stack Software Engineer" />
+  <img width="100%" src="./public/profile-banner.png" alt="Shantanu Paul | Full Stack Software Engineer" />
 </p>
 
 <p align="center">
@@ -43,39 +43,18 @@
 <a id="about"></a>
 <h2 align="center">🧑‍💻 About Me</h2>
 
-<table align="center">
-<tr>
-<td width="58%" valign="top">
+I'm a **Full Stack Software Engineer** at **E2X Infotech Pvt. Ltd.** based in Uttar Pradesh, India 🇮🇳. I have 2+ years of experience building web apps, mobile apps, and SaaS products.
 
-```ts
-let shantanu = {
-  role: "Full Stack Software Engineer",
-  company: "E2X Infotech Pvt. Ltd.",
-  experience: "2+ years",
-  location: "Uttar Pradesh, India 🇮🇳",
-  builds: ["Web apps", "Mobile apps", "SaaS"],
-  stack: ["React", "Next.js", "Node.js", "NestJS", "TypeScript"],
-  databases: ["MongoDB", "PostgreSQL", "MySQL"],
-  education: "MCA @ Galgotias University",
-  currentlyOpenTo: "Full Stack / React roles",
-};
-```
+- **Stack** · React, Next.js, Node.js, NestJS, and TypeScript
+- **Databases** · MongoDB, PostgreSQL, and MySQL
+- **Education** · MCA at Galgotias University
+- **Open to** · Full Stack and React roles
 
-</td>
-<td width="42%" align="center" valign="middle">
+### Highlights
 
-<h3>🏆 Rising Star Award</h3>
-<sub>E2X Infotech · Jan 2026</sub>
-<br/><br/>
-<h3>🏛️ Govt. of Madhya Pradesh</h3>
-<sub>FRAS Super Admin Dashboard</sub>
-<br/><br/>
-<h3>🌍 Live Products</h3>
-<sub>Favotrip · Ozeart · OctoTable</sub>
-
-</td>
-</tr>
-</table>
+- 🏆 **Rising Star Award** · E2X Infotech, Jan 2026
+- 🏛️ **Govt. of Madhya Pradesh** · FRAS Super Admin Dashboard
+- 🌍 **Live products** · Favotrip, Ozeart, and OctoTable
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A2A66,50:1E63D6,100:4FA3FF&height=3" />
 
